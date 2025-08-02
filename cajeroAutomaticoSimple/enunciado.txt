@@ -1,0 +1,17 @@
+Cajero Automático Simple
+Enunciado:
+Crea una clase CuentaBancaria:
+
+Atributos: titular, __saldo
+
+Métodos:
+depositar(monto)
+retirar(monto)
+mostrar_saldo()
+
+Agrega validaciones para evitar que el saldo quede negativo.
+
+Prueba:
+
+Crea una cuenta, haz depósitos y retiros.
+Intenta retirar más dinero del que hay (verifica que no se permita).

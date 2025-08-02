@@ -1,0 +1,14 @@
+Sistema de Mascotas
+Enunciado:
+Crea una clase Mascota con los siguientes requisitos:
+Atributos de instancia: nombre, edad, especie
+Atributo de clase: cantidad_mascotas
+
+Métodos:
+presentarse() → imprime: "Hola, soy <nombre>, un <especie> de <edad> años."
+cumplir_anios() → incrementa la edad en 1
+Encapsula el atributo edad como privado
+Usa @classmethod para mostrar cuántas mascotas se han creado
+
+Prueba:
+Crea 2 mascotas y llama a sus métodos. Muestra cuántas mascotas hay.
